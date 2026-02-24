@@ -1,0 +1,44 @@
+Problem Statement 1: Student Management System (JWT Based)
+Requirements
+Database
+Create a collection students with fields:
+•	name
+•	email
+•	age
+•	course
+•	password (hashed)
+Insert at least 5 student records.
+Functional Requirements
+Authentication APIs
+Register
+•	Endpoint: POST /register
+•	Save user with hashed password
+Login
+•	Endpoint: POST /login
+•	Verify email & password
+•	Generate JWT token
+Middleware
+Create auth middleware:
+•	Check token from header
+•	If valid → allow access
+•	If invalid → return error
+Protected routes:
+•	Get students
+•	Update student
+•	Delete student
+Header format:
+Authorization: Bearer <token>
+Student APIs (Protected)
+GET /students → Get all students with age > 21
+PUT /students/:id → Update one student
+DELETE /students/:id → Delete one student
+Error Handling
+Handle:
+•	Missing fields
+•	Invalid login
+•	Token missing/invalid
+•	Student not found
+•	Server errors
+
+
+
